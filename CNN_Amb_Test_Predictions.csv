@@ -1,45 +1,45 @@
 image_path,score_Crack,score_Pothole,score_Surface Erosion,predicted_class,actual_class_a,actual_class_b,correct,score
-Dataset/Pothole/529.jpg,0.23436671,0.21674487,0.54888844,Surface Erosion,Pothole,Surface Erosion,True,0.38281667
-Dataset/Pothole/619.jpg,0.06261234,0.465569,0.4718187,Surface Erosion,Pothole,Surface Erosion,True,0.46869385
-Dataset/Pothole/524.jpg,0.085163705,0.19310273,0.72173357,Surface Erosion,Pothole,Surface Erosion,True,0.45741814
-Dataset/Pothole/168.jpg,0.05380125,0.14965801,0.79654074,Surface Erosion,Pothole,Surface Erosion,True,0.47309938
-Dataset/Pothole/135.jpg,0.060220346,0.14212728,0.7976523,Surface Erosion,Pothole,Surface Erosion,True,0.4698898
-Dataset/Pothole/648.jpg,0.52680737,0.055438418,0.41775414,Crack,Pothole,Surface Erosion,False,0.23659629
-Dataset/Pothole/414.jpg,0.12205411,0.08143565,0.7965103,Surface Erosion,Pothole,Surface Erosion,True,0.43897295
-Dataset/Pothole/446.jpg,2.9320233e-07,0.17981972,0.82018,Surface Erosion,Pothole,Surface Erosion,True,0.49999985
-Dataset/Crack/629.jpg,0.15386067,0.24153672,0.6046026,Surface Erosion,Crack,Surface Erosion,True,0.37923163
-Dataset/Pothole/558.jpg,0.034707725,0.1611009,0.8041914,Surface Erosion,Pothole,Surface Erosion,True,0.48264617
-Dataset/Pothole/651.jpg,0.23462424,0.08352896,0.68184674,Surface Erosion,Pothole,Surface Erosion,True,0.38268784
-Dataset/Pothole/641.jpg,0.41746062,0.1082218,0.47431758,Surface Erosion,Pothole,Surface Erosion,True,0.2912697
-Dataset/Pothole/1408.jpg,0.12966107,0.14938557,0.72095335,Surface Erosion,Pothole,Surface Erosion,True,0.43516946
-Dataset/Crack/1331.jpg,0.44485477,0.06433663,0.4908086,Surface Erosion,Crack,Surface Erosion,True,0.46783167
-Dataset/Pothole/621.jpg,0.03152979,0.17483062,0.7936396,Surface Erosion,Pothole,Surface Erosion,True,0.4842351
-Dataset/Pothole/428.jpg,0.09945549,0.053233042,0.84731144,Surface Erosion,Pothole,Surface Erosion,True,0.45027223
-Dataset/Pothole/582.jpg,0.016103258,0.065653495,0.9182433,Surface Erosion,Pothole,Surface Erosion,True,0.4919484
-Dataset/Crack/768.jpg,0.45995113,0.03409365,0.5059552,Surface Erosion,Crack,Surface Erosion,True,0.4829532
-Dataset/Pothole/463.jpg,0.065040566,0.103904456,0.8310549,Surface Erosion,Pothole,Surface Erosion,True,0.4674797
-Dataset/Pothole/1179.jpg,0.13977538,0.12764095,0.7325837,Surface Erosion,Pothole,Surface Erosion,True,0.43011233
-Dataset/Pothole/387.jpg,0.43283996,0.08567151,0.4814885,Surface Erosion,Pothole,Surface Erosion,True,0.28358
-Dataset/Pothole/617.jpg,0.04136357,0.13410506,0.82453144,Surface Erosion,Pothole,Surface Erosion,True,0.47931826
-Dataset/Pothole/649.jpg,1.1229071e-07,0.056001596,0.94399834,Surface Erosion,Pothole,Surface Erosion,True,0.49999997
-Dataset/Crack/309.jpg,0.8971385,0.02305024,0.07981133,Crack,Crack,Surface Erosion,True,0.4884749
-Dataset/Pothole/136.jpg,0.08503977,0.07446691,0.84049326,Surface Erosion,Pothole,Surface Erosion,True,0.45748007
-Dataset/Pothole/157.jpg,0.031316712,0.09797116,0.87071216,Surface Erosion,Pothole,Surface Erosion,True,0.48434165
-Dataset/Pothole/777.jpg,0.2514821,0.19292639,0.55559146,Surface Erosion,Pothole,Surface Erosion,True,0.37425894
-Dataset/Pothole/447.jpg,0.30894136,0.09668496,0.59437364,Surface Erosion,Pothole,Surface Erosion,True,0.34552932
-Dataset/Crack/770.jpg,0.17137423,0.065626465,0.7629993,Surface Erosion,Crack,Surface Erosion,True,0.46718675
-Dataset/Pothole/1348.jpg,0.016295236,0.14217758,0.84152716,Surface Erosion,Pothole,Surface Erosion,True,0.49185237
-Dataset/Pothole/14.jpg,0.05652637,0.13289231,0.8105813,Surface Erosion,Pothole,Surface Erosion,True,0.47173682
-Dataset/Pothole/695.jpg,0.018779824,0.33422008,0.64700013,Surface Erosion,Pothole,Surface Erosion,True,0.49061012
-Dataset/Pothole/223.jpg,0.02643627,0.12203125,0.85153246,Surface Erosion,Pothole,Surface Erosion,True,0.48678187
-Dataset/Pothole/1350.jpg,0.0014338708,0.15670581,0.84186035,Surface Erosion,Pothole,Surface Erosion,True,0.49928308
-Dataset/Pothole/443.jpg,0.041755028,0.19777499,0.76047,Surface Erosion,Pothole,Surface Erosion,True,0.4791225
-Dataset/Pothole/214.jpg,0.18582535,0.088843875,0.72533077,Surface Erosion,Pothole,Surface Erosion,True,0.40708733
-Dataset/Crack/630.jpg,0.2886554,0.13269503,0.5786495,Surface Erosion,Crack,Surface Erosion,True,0.43365246
-Dataset/Pothole/1349.jpg,0.075797245,0.095942646,0.8282601,Surface Erosion,Pothole,Surface Erosion,True,0.4621014
-Dataset/Pothole/480.jpg,0.55137986,0.08244609,0.366174,Crack,Pothole,Surface Erosion,False,0.22431006
-Dataset/Pothole/637.jpg,0.00020243092,0.16891651,0.8308811,Surface Erosion,Pothole,Surface Erosion,True,0.49989882
-Dataset/Pothole/1451.jpg,0.006435871,0.16011016,0.833454,Surface Erosion,Pothole,Surface Erosion,True,0.4967821
-Dataset/Pothole/620.jpg,0.01089438,0.33120412,0.65790147,Surface Erosion,Pothole,Surface Erosion,True,0.4945528
-Dataset/Crack/308.jpg,0.6917101,0.070340514,0.2379493,Crack,Crack,Surface Erosion,True,0.4648297
-Dataset/Pothole/203.jpg,0.18009333,0.092013665,0.72789294,Surface Erosion,Pothole,Surface Erosion,True,0.4099533
+Dataset/Pothole/529.jpg,0.16351955,0.27064162,0.5658388,Surface Erosion,Pothole,Surface Erosion,True,0.41824022
+Dataset/Pothole/619.jpg,0.019895157,0.2404397,0.73966515,Surface Erosion,Pothole,Surface Erosion,True,0.49005243
+Dataset/Pothole/524.jpg,0.028817806,0.15135962,0.81982255,Surface Erosion,Pothole,Surface Erosion,True,0.48559108
+Dataset/Pothole/168.jpg,0.029012749,0.19179207,0.77919513,Surface Erosion,Pothole,Surface Erosion,True,0.4854936
+Dataset/Pothole/135.jpg,0.02265122,0.11280708,0.86454165,Surface Erosion,Pothole,Surface Erosion,True,0.48867437
+Dataset/Pothole/648.jpg,0.77903605,0.04441062,0.17655325,Crack,Pothole,Surface Erosion,False,0.11048193
+Dataset/Pothole/414.jpg,0.17343844,0.08945616,0.7371053,Surface Erosion,Pothole,Surface Erosion,True,0.41328073
+Dataset/Pothole/446.jpg,2.6224056e-08,0.13293792,0.8670621,Surface Erosion,Pothole,Surface Erosion,True,0.5
+Dataset/Crack/629.jpg,0.029868571,0.38274753,0.5873839,Surface Erosion,Crack,Surface Erosion,True,0.30862623
+Dataset/Pothole/558.jpg,0.0012532778,0.13269427,0.8660525,Surface Erosion,Pothole,Surface Erosion,True,0.49937338
+Dataset/Pothole/651.jpg,0.15720813,0.09470212,0.74808973,Surface Erosion,Pothole,Surface Erosion,True,0.42139593
+Dataset/Pothole/641.jpg,0.4477702,0.09721546,0.45501435,Surface Erosion,Pothole,Surface Erosion,True,0.2761149
+Dataset/Pothole/1408.jpg,0.03838039,0.1000663,0.8615533,Surface Erosion,Pothole,Surface Erosion,True,0.4808098
+Dataset/Crack/1331.jpg,0.47799137,0.08149471,0.4405139,Crack,Crack,Surface Erosion,True,0.45925266
+Dataset/Pothole/621.jpg,0.0038324571,0.06331231,0.9328552,Surface Erosion,Pothole,Surface Erosion,True,0.49808374
+Dataset/Pothole/428.jpg,0.17965353,0.08253765,0.7378088,Surface Erosion,Pothole,Surface Erosion,True,0.41017324
+Dataset/Pothole/582.jpg,0.042081445,0.09110909,0.8668095,Surface Erosion,Pothole,Surface Erosion,True,0.4789593
+Dataset/Crack/768.jpg,0.59271026,0.07259494,0.33469474,Crack,Crack,Surface Erosion,True,0.4637025
+Dataset/Pothole/463.jpg,0.009103955,0.106266305,0.8846298,Surface Erosion,Pothole,Surface Erosion,True,0.49544805
+Dataset/Pothole/1179.jpg,0.07325653,0.19932407,0.72741944,Surface Erosion,Pothole,Surface Erosion,True,0.46337175
+Dataset/Pothole/387.jpg,0.22263762,0.109625846,0.66773653,Surface Erosion,Pothole,Surface Erosion,True,0.38868117
+Dataset/Pothole/617.jpg,0.025822824,0.17974801,0.7944292,Surface Erosion,Pothole,Surface Erosion,True,0.4870886
+Dataset/Pothole/649.jpg,3.3269512e-07,0.06442467,0.935575,Surface Erosion,Pothole,Surface Erosion,True,0.49999985
+Dataset/Crack/309.jpg,0.78251904,0.063681975,0.15379897,Crack,Crack,Surface Erosion,True,0.46815902
+Dataset/Pothole/136.jpg,0.104479745,0.101966105,0.7935542,Surface Erosion,Pothole,Surface Erosion,True,0.44776013
+Dataset/Pothole/157.jpg,0.014831913,0.09232089,0.8928472,Surface Erosion,Pothole,Surface Erosion,True,0.49258405
+Dataset/Pothole/777.jpg,0.17059706,0.16627723,0.6631257,Surface Erosion,Pothole,Surface Erosion,True,0.41470146
+Dataset/Pothole/447.jpg,0.38041177,0.13960014,0.4799881,Surface Erosion,Pothole,Surface Erosion,True,0.30979413
+Dataset/Crack/770.jpg,0.18479273,0.066112325,0.74909496,Surface Erosion,Crack,Surface Erosion,True,0.46694386
+Dataset/Pothole/1348.jpg,0.00053403,0.08967037,0.9097956,Surface Erosion,Pothole,Surface Erosion,True,0.49973297
+Dataset/Pothole/14.jpg,0.050908346,0.19437192,0.75471973,Surface Erosion,Pothole,Surface Erosion,True,0.47454584
+Dataset/Pothole/695.jpg,0.0031265747,0.4664652,0.53040826,Surface Erosion,Pothole,Surface Erosion,True,0.49843675
+Dataset/Pothole/223.jpg,0.013907666,0.13747396,0.8486184,Surface Erosion,Pothole,Surface Erosion,True,0.49304616
+Dataset/Pothole/1350.jpg,7.078653e-05,0.10114961,0.8987796,Surface Erosion,Pothole,Surface Erosion,True,0.4999646
+Dataset/Pothole/443.jpg,0.018864674,0.14045961,0.84067565,Surface Erosion,Pothole,Surface Erosion,True,0.49056762
+Dataset/Pothole/214.jpg,0.1877081,0.13985856,0.6724333,Surface Erosion,Pothole,Surface Erosion,True,0.40614593
+Dataset/Crack/630.jpg,0.256162,0.21018036,0.53365767,Surface Erosion,Crack,Surface Erosion,True,0.39490983
+Dataset/Pothole/1349.jpg,0.025507832,0.09568145,0.87881064,Surface Erosion,Pothole,Surface Erosion,True,0.48724604
+Dataset/Pothole/480.jpg,0.27710858,0.09000368,0.6328878,Surface Erosion,Pothole,Surface Erosion,True,0.36144572
+Dataset/Pothole/637.jpg,4.9329906e-06,0.09374401,0.90625095,Surface Erosion,Pothole,Surface Erosion,True,0.4999975
+Dataset/Pothole/1451.jpg,0.006403341,0.16003497,0.8335618,Surface Erosion,Pothole,Surface Erosion,True,0.49679837
+Dataset/Pothole/620.jpg,0.0044148397,0.18269086,0.8128943,Surface Erosion,Pothole,Surface Erosion,True,0.49779257
+Dataset/Crack/308.jpg,0.35644946,0.0999161,0.5436345,Surface Erosion,Crack,Surface Erosion,True,0.45004195
+Dataset/Pothole/203.jpg,0.18813685,0.09258694,0.7192763,Surface Erosion,Pothole,Surface Erosion,True,0.40593162
