@@ -12,3 +12,5 @@ ipykernel
 scikit-image
 torch
 torchvision
+torchmetrics
+grad-cam
